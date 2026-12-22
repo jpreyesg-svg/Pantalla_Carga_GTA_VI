@@ -103,7 +103,3 @@ Al ejecutarse en esta pequeña computadora de bolsillo basada en ESP32, realiza 
 
 • Falso error: Apenas llega al 100% (tras esperar 0.35 segundos), la pantalla se pone negra y muestra en rojo: "ERROR CRITICO DE MEMORIA".
 • Mensaje motivacional: 2.5 segundos después, borra el error y muestra el mensaje final en blanco: "TRABAJA DURO, COMPRA PS5, JUEGALO!".
-Si quieres, puedo ayudarte a:
-• Modificar los textos o los tiempos de la broma
-• Adaptar el código para otra pantalla o placa Arduino/ESP32
-• Explicar línea por línea alguna parte específica del código
