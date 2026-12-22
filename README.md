@@ -6,6 +6,7 @@ Los desarrolladores aprenderán a trabajar con las capacidades de pantalla y alt
 
 dirección del proyecto subido a: https://www.schematik.io/projects/gta-vi-intro-loading-screen-h2wtIMG_20261120_215342
 
+<img width="3000" height="4000" alt="714249604-44d318eb-82b7-444c-a38b-68fbeacf8f74" src="https://github.com/user-attachments/assets/9a2a8659-9498-4e87-876d-0d69f9c6558d" />
 
 
 
